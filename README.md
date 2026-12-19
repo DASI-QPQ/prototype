@@ -107,7 +107,3 @@ cd frontend; npm ci; npm run dev
 ```
 
 Kiểm thử: `.\.venv\Scripts\python -m pytest` trong `backend/` (bỏ qua các ca cần CSDL nếu không kết nối được PostgreSQL), `npx playwright test` trong `frontend/` khi Docker đang chạy. E2E phát lại kịch bản, tức là xóa dữ liệu hiện có.
-
-## So với bản đầy đủ
-
-Nguyên mẫu không có: đăng nhập, quản lý thành viên, kết nối GitHub và Google Drive, thông báo và email, sửa hoặc duyệt kế hoạch trên giao diện. Những phần này nằm ở [egrs-platform/](../egrs-platform/README.md).
