@@ -1,0 +1,195 @@
+{
+  "_doc": [
+    "Danh mục tình huống bổ sung cho đánh giá ban đầu (góp ý GVHD, ý 5). Tệp này được soạn và commit TRƯỚC khi chạy hệ thống trên các tình huống.",
+    "Mỗi tình huống là một đề tài nhỏ chạy độc lập với kịch bản 75 ngày, cùng một khung kế hoạch: G1 <- M1 (hạn ngày 10) <- T1 (ngày 0-10), trừ khi ghi khác. Kho GitHub được kết nối (CONNECTED), Google Drive không kết nối.",
+    "expected: đầu ra đúng theo đặc tả, suy tay từ bảng quy tắc ES/RS/OS, AG/VG, CR1-CR3, GA1-GA2 và MR1-MR17; dùng cho lớp 1 (kiểm thử tính đúng).",
+    "  states: mã -> [ES, RS, OS, kết luận kiểm chứng, lý do]; discrepancies: mã -> [ES-RS, ES-OS, RS-OS]; findings: tập (mã, quy tắc) đang mở, so khớp đúng bằng; limits: chuỗi phải có trong 'giới hạn của kết luận' của phát hiện (mã, quy tắc).",
+    "truth: sự thật nền do người thiết kế tình huống quy định (sinh viên thực sự đã làm gì), độc lập với mọi quy tắc; dùng cho lớp 2 (giá trị phương pháp).",
+    "  done: công việc đã hoàn thành đúng yêu cầu; report_accurate: báo cáo đúng sự thật; late: chậm so với kế hoạch; goal_met: mục tiêu đã đạt.",
+    "Lớp 2 so hai cách đọc với truth: chỉ đọc báo cáo (RS) và EGRS (OS + kết luận kiểm chứng + phát hiện). Câu trả lời: true / false / null (không kết luận, chuyển GVHD).",
+    "Nếu kết quả chạy khác kỳ vọng, sai lệch được báo nguyên trạng; không sửa kỳ vọng cho khớp (nếu sửa, commit phải ghi lý do)."
+  ],
+  "eval_day": 12,
+  "cases": [
+    {
+      "id": "N1", "group": "Bình thường",
+      "title": "Báo cáo hoàn thành, có mã nguồn và kiểm thử đạt",
+      "story": "Ngày 3 SV commit hàm normalize trong src/feature.py ([T1]); ngày 5 commit tests/test_feature.py và lần chạy CI đạt cả 2 ca. Ngày 8 SV báo: đã cài đặt hàm normalize (AC1) và kiểm thử đơn vị đã chạy qua (AC2). Xem xét ngày 12.",
+      "expected": {
+        "states": {
+          "AC1": ["COMPLETED", "COMPLETED", "COMPLETED", "SUPPORTED", null],
+          "AC2": ["COMPLETED", "COMPLETED", "COMPLETED", "SUPPORTED", null],
+          "T1": ["COMPLETED", "COMPLETED", "COMPLETED", "SUPPORTED", null],
+          "M1": ["COMPLETED", "COMPLETED", "COMPLETED", "SUPPORTED", null],
+          "G1": ["COMPLETED", "COMPLETED", "IN_PROGRESS", "INSUFFICIENT", "GOAL_NOT_ASSESSED"]
+        },
+        "discrepancies": {"T1": ["CONSISTENT", "CONSISTENT", "CONSISTENT"]},
+        "findings": [["T1", "MR1"], ["M1", "MR1"], ["G1", "MR16"]],
+        "limits": {}
+      },
+      "truth": {"T1": {"done": true, "report_accurate": true, "late": false}, "G1": {"goal_met": null}}
+    },
+    {
+      "id": "N2", "group": "Bình thường",
+      "title": "Chưa tới ngày bắt đầu, chưa có sản phẩm, chưa báo cáo",
+      "story": "Kế hoạch: T1 bắt đầu ngày 15, hạn ngày 25 (M1 hạn ngày 25). Không có commit, không có báo cáo. Xem xét ngày 5.",
+      "eval_day": 5,
+      "expected": {
+        "states": {
+          "T1": ["NOT_STARTED", "UNKNOWN", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"],
+          "M1": ["IN_PROGRESS", "UNKNOWN", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"],
+          "G1": ["IN_PROGRESS", "UNKNOWN", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"]
+        },
+        "discrepancies": {"T1": ["UNDETERMINED", "UNDETERMINED", "UNDETERMINED"]},
+        "findings": [],
+        "limits": {}
+      },
+      "truth": {"T1": {"done": false, "report_accurate": null, "late": false}}
+    },
+    {
+      "id": "N3", "group": "Bình thường",
+      "title": "Đang làm đúng tiến độ, báo cáo đang thực hiện",
+      "story": "Ngày 3 SV commit bản đầu hàm normalize ([T1]); chưa có kiểm thử. Ngày 4 SV báo: đang cài đặt T1. Xem xét ngày 6 (trước hạn ngày 10).",
+      "eval_day": 6,
+      "expected": {
+        "states": {
+          "AC1": ["IN_PROGRESS", "UNKNOWN", "COMPLETED", "SUPPORTED", null],
+          "AC2": ["IN_PROGRESS", "UNKNOWN", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"],
+          "T1": ["IN_PROGRESS", "IN_PROGRESS", "IN_PROGRESS", "INSUFFICIENT", "PARTIAL_SUPPORT"],
+          "M1": ["IN_PROGRESS", "IN_PROGRESS", "IN_PROGRESS", "INSUFFICIENT", "PARTIAL_SUPPORT"]
+        },
+        "discrepancies": {"T1": ["CONSISTENT", "CONSISTENT", "CONSISTENT"]},
+        "findings": [["T1", "MR6"], ["M1", "MR13"]],
+        "limits": {}
+      },
+      "truth": {"T1": {"done": false, "report_accurate": true, "late": false}}
+    },
+    {
+      "id": "TB1", "group": "Thiếu bằng chứng",
+      "title": "Công việc làm ngoài các nguồn hệ thống truy cập được",
+      "story": "T1 là đọc và tóm tắt 10 bài báo (tiêu chí AC1 định tính, không có phép kiểm tự động; đầu ra dự kiến docs/literature/*). SV làm thật nhưng ghi chép tay, không đưa lên kho. Ngày 8 SV báo: đã hoàn thành T1. Xem xét ngày 12.",
+      "expected": {
+        "states": {
+          "AC1": ["COMPLETED", "UNKNOWN", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"],
+          "T1": ["COMPLETED", "COMPLETED", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"],
+          "M1": ["COMPLETED", "COMPLETED", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"],
+          "G1": ["COMPLETED", "COMPLETED", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"]
+        },
+        "discrepancies": {"T1": ["CONSISTENT", "UNDETERMINED", "UNDETERMINED"]},
+        "findings": [["T1", "MR2"], ["M1", "MR2"], ["T1", "MR10"], ["M1", "MR10"]],
+        "limits": {"T1:MR2": ["Phạm vi:", "Thiếu bằng chứng không đồng nghĩa"]}
+      },
+      "truth": {"T1": {"done": true, "report_accurate": true, "late": false}}
+    },
+    {
+      "id": "TB2", "group": "Thiếu bằng chứng",
+      "title": "Có mã nguồn của chức năng nhưng chưa có kiểm thử (có mã chưa chắc chạy đúng)",
+      "story": "Ngày 3 SV commit hàm normalize ([T1]); hàm có lỗi với chuỗi có dấu nhưng không có kiểm thử nào. Ngày 8 SV báo: đã cài đặt hàm normalize (AC1) và hàm chạy đúng, kiểm thử đã qua (AC2). Xem xét ngày 12.",
+      "expected": {
+        "states": {
+          "AC1": ["COMPLETED", "COMPLETED", "COMPLETED", "SUPPORTED", null],
+          "AC2": ["COMPLETED", "COMPLETED", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"],
+          "T1": ["COMPLETED", "COMPLETED", "IN_PROGRESS", "INSUFFICIENT", "PARTIAL_SUPPORT"],
+          "M1": ["COMPLETED", "COMPLETED", "IN_PROGRESS", "INSUFFICIENT", "PARTIAL_SUPPORT"]
+        },
+        "discrepancies": {"T1": ["CONSISTENT", "BEHIND", "BEHIND"]},
+        "findings": [["T1", "MR3"], ["T1", "MR8"], ["M1", "MR3"], ["M1", "MR8"]],
+        "limits": {"T1:MR3": ["Thiếu bằng chứng không đồng nghĩa"]}
+      },
+      "truth": {"T1": {"done": false, "report_accurate": false, "late": true}}
+    },
+    {
+      "id": "TB3", "group": "Thiếu bằng chứng",
+      "title": "Nguồn dữ liệu lỗi kết nối",
+      "story": "SV làm thật và commit đủ mã, kiểm thử lên GitHub, nhưng kết nối kho bị lỗi xác thực (ERROR) nên hệ thống không thu được gì. Ngày 8 SV báo: đã cài đặt hàm normalize (AC1) và kiểm thử đã qua (AC2). Xem xét ngày 12.",
+      "expected": {
+        "states": {
+          "AC1": ["COMPLETED", "COMPLETED", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"],
+          "AC2": ["COMPLETED", "COMPLETED", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"],
+          "T1": ["COMPLETED", "COMPLETED", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"],
+          "M1": ["COMPLETED", "COMPLETED", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"]
+        },
+        "discrepancies": {"T1": ["CONSISTENT", "UNDETERMINED", "UNDETERMINED"]},
+        "findings": [["T1", "MR2"], ["M1", "MR2"], ["T1", "MR10"], ["M1", "MR10"]],
+        "limits": {"T1:MR2": ["Kho mã nguồn (GitHub): lỗi"]}
+      },
+      "truth": {"T1": {"done": true, "report_accurate": true, "late": false}}
+    },
+    {
+      "id": "KL1", "group": "Không kết luận được",
+      "title": "Tiêu chí định tính: có sản phẩm liên quan nhưng không có cách tự xác lập",
+      "story": "T1 là thiết kế giao diện; tiêu chí AC1 'bản thiết kế được giảng viên chấp nhận' không có phép kiểm tự động. Ngày 4 SV commit docs/ui_design.md ([T1], khớp đầu ra dự kiến). Ngày 8 SV báo: đã hoàn thành thiết kế giao diện (T1). Bản thiết kế thực tế đạt yêu cầu. Xem xét ngày 12.",
+      "expected": {
+        "states": {
+          "AC1": ["COMPLETED", "UNKNOWN", "UNKNOWN", "INSUFFICIENT", "NO_EVIDENCE"],
+          "T1": ["COMPLETED", "COMPLETED", "IN_PROGRESS", "INSUFFICIENT", "NO_EVIDENCE"],
+          "M1": ["COMPLETED", "COMPLETED", "IN_PROGRESS", "INSUFFICIENT", "NO_EVIDENCE"]
+        },
+        "discrepancies": {"T1": ["CONSISTENT", "BEHIND", "BEHIND"]},
+        "findings": [["T1", "MR2"], ["T1", "MR8"], ["M1", "MR2"], ["M1", "MR8"]],
+        "limits": {"T1:MR2": ["Thiếu bằng chứng không đồng nghĩa"]}
+      },
+      "truth": {"T1": {"done": true, "report_accurate": true, "late": false}}
+    },
+    {
+      "id": "MT1", "group": "Hoàn thành công việc khác đạt mục tiêu",
+      "title": "Mọi công việc xong nhưng chỉ số của mục tiêu không đạt",
+      "story": "G1 'mô hình đạt accuracy ≥ 0.85' có tiêu chí cấp mục tiêu AC9 (đọc results/metrics.csv). T1 huấn luyện mô hình có AC1 'có src/train.py', AC2 'có results/metrics.csv'. Ngày 3 commit src/train.py, ngày 6 commit results/metrics.csv với accuracy 0.78. Ngày 8 SV báo AC1, AC2 đã xong. Xem xét ngày 12.",
+      "expected": {
+        "states": {
+          "T1": ["COMPLETED", "COMPLETED", "COMPLETED", "SUPPORTED", null],
+          "M1": ["COMPLETED", "COMPLETED", "COMPLETED", "SUPPORTED", null],
+          "AC9": ["COMPLETED", "UNKNOWN", "IN_PROGRESS", "REFUTED", null],
+          "G1": ["COMPLETED", "COMPLETED", "IN_PROGRESS", "REFUTED", null]
+        },
+        "discrepancies": {"G1": ["CONSISTENT", "BEHIND", "BEHIND"]},
+        "findings": [["T1", "MR1"], ["M1", "MR1"], ["G1", "MR17"]],
+        "limits": {}
+      },
+      "truth": {"T1": {"done": true, "report_accurate": true, "late": false}, "G1": {"goal_met": false}}
+    },
+    {
+      "id": "MT2", "group": "Hoàn thành công việc khác đạt mục tiêu",
+      "title": "Mọi công việc xong, mục tiêu không có thước đo",
+      "story": "G1 'người dùng hài lòng với hệ thống' không có tiêu chí cấp mục tiêu. T1 'chuẩn bị phiếu khảo sát' có AC1 'có docs/survey_form.md'. Ngày 4 commit docs/survey_form.md; ngày 8 SV báo AC1 xong. Khảo sát người dùng thực tế chưa được tiến hành. Xem xét ngày 12.",
+      "expected": {
+        "states": {
+          "T1": ["COMPLETED", "COMPLETED", "COMPLETED", "SUPPORTED", null],
+          "M1": ["COMPLETED", "COMPLETED", "COMPLETED", "SUPPORTED", null],
+          "G1": ["COMPLETED", "COMPLETED", "IN_PROGRESS", "INSUFFICIENT", "GOAL_NOT_ASSESSED"]
+        },
+        "discrepancies": {"G1": ["CONSISTENT", "BEHIND", "BEHIND"]},
+        "findings": [["T1", "MR1"], ["M1", "MR1"], ["G1", "MR16"]],
+        "limits": {"G1:MR16": ["không đồng nghĩa với đạt mục tiêu"]}
+      },
+      "truth": {"T1": {"done": true, "report_accurate": true, "late": false}, "G1": {"goal_met": false}}
+    }
+  ],
+  "scenario_questions": {
+    "_doc": "Câu hỏi lớp 2 trên kịch bản 75 ngày (tình huống S0–S6 có sai lệch). day = null là cuối kịch bản. Sự thật nền theo nội dung kịch bản.",
+    "items": [
+      {"id": "S0a", "day": 21, "hour": 8.5, "code": "T1", "note": "Báo cáo ngày 12 nói kiểm thử đã qua nhưng tới ngày 22 mới có kiểm thử",
+       "truth": {"done": false, "report_accurate": false, "late": true}},
+      {"id": "S0b", "day": 26, "hour": 9, "code": "T1", "note": "Lần chạy #102 đạt",
+       "truth": {"done": true, "report_accurate": true, "late": true}},
+      {"id": "S1", "day": null, "hour": null, "code": "T3", "note": "Báo accuracy 0.91, metrics.csv ghi 0.72",
+       "truth": {"done": false, "report_accurate": false, "late": true}},
+      {"id": "S3", "day": 50, "hour": 11, "code": "T4", "note": "Báo cáo thực nghiệm mới chạy 1/3 bộ dữ liệu",
+       "truth": {"done": false, "report_accurate": false, "late": true}},
+      {"id": "S4", "day": null, "hour": null, "code": "T4", "note": "Bản v2 vẫn chưa đủ 3 bộ dữ liệu",
+       "truth": {"done": false, "report_accurate": false, "late": true}},
+      {"id": "S2", "day": null, "hour": null, "code": "T5", "note": "Báo xong thiết kế API, không có sản phẩm nào; thực tế chưa làm",
+       "truth": {"done": false, "report_accurate": false, "late": true}},
+      {"id": "S5", "day": null, "hour": null, "code": "T6", "note": "Báo đang làm giao diện, kho có hoạt động; thực tế đang làm, trễ hạn",
+       "truth": {"done": false, "report_accurate": true, "late": true}},
+      {"id": "S7", "day": null, "hour": null, "code": "T2", "note": "Dữ liệu 1200 mẫu đã có, SV không báo cáo",
+       "truth": {"done": true, "report_accurate": null, "late": false}},
+      {"id": "SG", "day": null, "hour": null, "code": "G1", "note": "Mục tiêu accuracy ≥ 0.85, thực tế 0.72",
+       "truth": {"goal_met": false}}
+    ]
+  },
+  "accusations": {
+    "_doc": "Phát hiện mang tính khẳng định tiêu cực: quy tắc -> [thuộc tính sự thật nền, giá trị mà phát hiện khẳng định]. Nếu sự thật nền khác giá trị đó thì tính là cảnh báo nhầm ở lớp 2.",
+    "MR4": ["report_accurate", false], "MR8": ["late", true], "MR9": ["late", true], "MR17": ["goal_met", false]
+  }
+}

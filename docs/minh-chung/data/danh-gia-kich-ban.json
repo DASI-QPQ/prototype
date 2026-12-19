@@ -1,0 +1,1502 @@
+{
+ "project_id": 1,
+ "evaluated_at": "2026-12-16T10:08:37.858271+00:00",
+ "passed": 108,
+ "total": 108,
+ "metrics": {
+  "finding_recall": 1.0,
+  "link_precision": 0.6,
+  "decomposition_recall": 1.0,
+  "plan_extraction_recall": 1.0
+ },
+ "sections": [
+  {
+   "id": "E1",
+   "name": "Tái dựng trạng thái ba góc nhìn",
+   "checks": [
+    {
+     "id": "E1-21-AC1",
+     "desc": "Sau hạn M1 – tình huống minh họa D3 Bảng 7.8: AC1 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-21-AC2",
+     "desc": "Sau hạn M1 – tình huống minh họa D3 Bảng 7.8: AC2 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "UNKNOWN",
+      "INSUFFICIENT"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "UNKNOWN",
+      "INSUFFICIENT"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-21-AC3",
+     "desc": "Sau hạn M1 – tình huống minh họa D3 Bảng 7.8: AC3 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "UNKNOWN",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "UNKNOWN",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-21-T1",
+     "desc": "Sau hạn M1 – tình huống minh họa D3 Bảng 7.8: T1 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "INSUFFICIENT"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "INSUFFICIENT"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-21-T2",
+     "desc": "Sau hạn M1 – tình huống minh họa D3 Bảng 7.8: T2 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "UNKNOWN",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "UNKNOWN",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-21-M1",
+     "desc": "Sau hạn M1 – tình huống minh họa D3 Bảng 7.8: M1 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "IN_PROGRESS",
+      "IN_PROGRESS",
+      "INSUFFICIENT"
+     ],
+     "actual": [
+      "COMPLETED",
+      "IN_PROGRESS",
+      "IN_PROGRESS",
+      "INSUFFICIENT"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-23-AC2",
+     "desc": "Lần chạy kiểm thử #101 thất bại: AC2 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-23-T1",
+     "desc": "Lần chạy kiểm thử #101 thất bại: T1 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-26-AC2",
+     "desc": "Sau lần chạy kiểm thử #102 đạt – D3 Bảng 7.10: AC2 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-26-T1",
+     "desc": "Sau lần chạy kiểm thử #102 đạt – D3 Bảng 7.10: T1 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-26-T2",
+     "desc": "Sau lần chạy kiểm thử #102 đạt – D3 Bảng 7.10: T2 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "UNKNOWN",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "UNKNOWN",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-26-M1",
+     "desc": "Sau lần chạy kiểm thử #102 đạt – D3 Bảng 7.10: M1 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "IN_PROGRESS",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "IN_PROGRESS",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-50-AC6",
+     "desc": "S3 – bằng chứng mâu thuẫn (họp giữa kỳ): AC6 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "UNKNOWN",
+      "CONFLICTING"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "UNKNOWN",
+      "CONFLICTING"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-50-T4",
+     "desc": "S3 – bằng chứng mâu thuẫn (họp giữa kỳ): T4 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "UNKNOWN",
+      "CONFLICTING"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "UNKNOWN",
+      "CONFLICTING"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-50-AC4",
+     "desc": "S3 – bằng chứng mâu thuẫn (họp giữa kỳ): AC4 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-50-T3",
+     "desc": "S3 – bằng chứng mâu thuẫn (họp giữa kỳ): T3 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-T1",
+     "desc": "Hiện tại (cuối kịch bản): T1 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-T2",
+     "desc": "Hiện tại (cuối kịch bản): T2 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "UNKNOWN",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "UNKNOWN",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-AC4",
+     "desc": "Hiện tại (cuối kịch bản): AC4 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-AC5",
+     "desc": "Hiện tại (cuối kịch bản): AC5 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "COMPLETED",
+      "SUPPORTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-T3",
+     "desc": "Hiện tại (cuối kịch bản): T3 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-AC6",
+     "desc": "Hiện tại (cuối kịch bản): AC6 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-T4",
+     "desc": "Hiện tại (cuối kịch bản): T4 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-AC7",
+     "desc": "Hiện tại (cuối kịch bản): AC7 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "UNKNOWN",
+      "UNKNOWN",
+      "INSUFFICIENT"
+     ],
+     "actual": [
+      "COMPLETED",
+      "UNKNOWN",
+      "UNKNOWN",
+      "INSUFFICIENT"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-T5",
+     "desc": "Hiện tại (cuối kịch bản): T5 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "COMPLETED",
+      "UNKNOWN",
+      "INSUFFICIENT"
+     ],
+     "actual": [
+      "COMPLETED",
+      "COMPLETED",
+      "UNKNOWN",
+      "INSUFFICIENT"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-T6",
+     "desc": "Hiện tại (cuối kịch bản): T6 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "IN_PROGRESS",
+      "IN_PROGRESS",
+      "INSUFFICIENT"
+     ],
+     "actual": [
+      "COMPLETED",
+      "IN_PROGRESS",
+      "IN_PROGRESS",
+      "INSUFFICIENT"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-AC9",
+     "desc": "Hiện tại (cuối kịch bản): AC9 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "UNKNOWN",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "UNKNOWN",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-G1",
+     "desc": "Hiện tại (cuối kịch bản): G1 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "IN_PROGRESS",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "IN_PROGRESS",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-G2",
+     "desc": "Hiện tại (cuối kịch bản): G2 ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "IN_PROGRESS",
+      "IN_PROGRESS",
+      "INSUFFICIENT"
+     ],
+     "actual": [
+      "COMPLETED",
+      "IN_PROGRESS",
+      "IN_PROGRESS",
+      "INSUFFICIENT"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E1-now-P",
+     "desc": "Hiện tại (cuối kịch bản): P ⟨ES, RS, OS, verification⟩",
+     "expected": [
+      "COMPLETED",
+      "IN_PROGRESS",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "actual": [
+      "COMPLETED",
+      "IN_PROGRESS",
+      "IN_PROGRESS",
+      "REFUTED"
+     ],
+     "pass": true
+    }
+   ],
+   "passed": 30,
+   "total": 30
+  },
+  {
+   "id": "E2",
+   "name": "Sai lệch giữa các góc nhìn (D3 Bảng 7.9)",
+   "checks": [
+    {
+     "id": "E2-21-T1",
+     "desc": "Ngày 21: T1 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+     "expected": [
+      "CONSISTENT",
+      "BEHIND",
+      "BEHIND"
+     ],
+     "actual": [
+      "CONSISTENT",
+      "BEHIND",
+      "BEHIND"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E2-21-T2",
+     "desc": "Ngày 21: T2 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+     "expected": [
+      "UNDETERMINED",
+      "CONSISTENT",
+      "UNDETERMINED"
+     ],
+     "actual": [
+      "UNDETERMINED",
+      "CONSISTENT",
+      "UNDETERMINED"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E2-21-M1",
+     "desc": "Ngày 21: M1 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+     "expected": [
+      "BEHIND",
+      "BEHIND",
+      "CONSISTENT"
+     ],
+     "actual": [
+      "BEHIND",
+      "BEHIND",
+      "CONSISTENT"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E2-26-M1",
+     "desc": "Ngày 26: M1 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+     "expected": [
+      "BEHIND",
+      "CONSISTENT",
+      "AHEAD"
+     ],
+     "actual": [
+      "BEHIND",
+      "CONSISTENT",
+      "AHEAD"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E2-now-T3",
+     "desc": "Ngày hiện tại: T3 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+     "expected": [
+      "CONSISTENT",
+      "BEHIND",
+      "BEHIND"
+     ],
+     "actual": [
+      "CONSISTENT",
+      "BEHIND",
+      "BEHIND"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E2-now-T6",
+     "desc": "Ngày hiện tại: T6 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+     "expected": [
+      "BEHIND",
+      "BEHIND",
+      "CONSISTENT"
+     ],
+     "actual": [
+      "BEHIND",
+      "BEHIND",
+      "CONSISTENT"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E2-now-T5",
+     "desc": "Ngày hiện tại: T5 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+     "expected": [
+      "CONSISTENT",
+      "UNDETERMINED",
+      "UNDETERMINED"
+     ],
+     "actual": [
+      "CONSISTENT",
+      "UNDETERMINED",
+      "UNDETERMINED"
+     ],
+     "pass": true
+    }
+   ],
+   "passed": 7,
+   "total": 7
+  },
+  {
+   "id": "E3",
+   "name": "Kiểm chứng nhận định nguyên tử",
+   "checks": [
+    {
+     "id": "E3-21-0",
+     "desc": "“Đã cài đặt hàm clean_text” – ngày 21",
+     "expected": [
+      "SUPPORTED",
+      null
+     ],
+     "actual": [
+      "SUPPORTED",
+      null
+     ],
+     "pass": true
+    },
+    {
+     "id": "E3-21-1",
+     "desc": "“Kiểm thử đơn vị đã chạy qua” – ngày 21",
+     "expected": [
+      "INSUFFICIENT",
+      "NO_EVIDENCE"
+     ],
+     "actual": [
+      "INSUFFICIENT",
+      "NO_EVIDENCE"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E3-23-2",
+     "desc": "“Kiểm thử đơn vị đã chạy qua” – ngày 23",
+     "expected": [
+      "REFUTED",
+      null
+     ],
+     "actual": [
+      "REFUTED",
+      null
+     ],
+     "pass": true
+    },
+    {
+     "id": "E3-now-3",
+     "desc": "“Kiểm thử đơn vị đã chạy qua” – ngày hiện tại",
+     "expected": [
+      "SUPPORTED",
+      null
+     ],
+     "actual": [
+      "SUPPORTED",
+      null
+     ],
+     "pass": true
+    },
+    {
+     "id": "E3-now-4",
+     "desc": "“Đã viết mã huấn luyện src/train.py” – ngày hiện tại",
+     "expected": [
+      "SUPPORTED",
+      null
+     ],
+     "actual": [
+      "SUPPORTED",
+      null
+     ],
+     "pass": true
+    },
+    {
+     "id": "E3-now-5",
+     "desc": "“Độ chính xác (accuracy) trên tập kiểm thử đạt 0.91” – ngày hiện tại",
+     "expected": [
+      "REFUTED",
+      null
+     ],
+     "actual": [
+      "REFUTED",
+      null
+     ],
+     "pass": true
+    },
+    {
+     "id": "E3-50-6",
+     "desc": "“Báo cáo trình bày kết quả trên 3 bộ dữ liệu” – ngày 50",
+     "expected": [
+      "CONFLICTING",
+      null
+     ],
+     "actual": [
+      "CONFLICTING",
+      null
+     ],
+     "pass": true
+    },
+    {
+     "id": "E3-50-7",
+     "desc": "“Đã hoàn thành viết báo cáo thực nghiệm (T4)” – ngày 50",
+     "expected": [
+      "CONFLICTING",
+      null
+     ],
+     "actual": [
+      "CONFLICTING",
+      null
+     ],
+     "pass": true
+    },
+    {
+     "id": "E3-now-8",
+     "desc": "“Báo cáo trình bày kết quả trên 3 bộ dữ liệu” – ngày hiện tại",
+     "expected": [
+      "REFUTED",
+      null
+     ],
+     "actual": [
+      "REFUTED",
+      null
+     ],
+     "pass": true
+    },
+    {
+     "id": "E3-now-9",
+     "desc": "“Đã hoàn thành thiết kế API phục vụ mô hình (T5)” – ngày hiện tại",
+     "expected": [
+      "INSUFFICIENT",
+      "NO_EVIDENCE"
+     ],
+     "actual": [
+      "INSUFFICIENT",
+      "NO_EVIDENCE"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E3-now-10",
+     "desc": "“Đang xây dựng giao diện demo (T6)” – ngày hiện tại",
+     "expected": [
+      "INSUFFICIENT",
+      "NO_EVIDENCE"
+     ],
+     "actual": [
+      "INSUFFICIENT",
+      "NO_EVIDENCE"
+     ],
+     "pass": true
+    }
+   ],
+   "passed": 11,
+   "total": 11
+  },
+  {
+   "id": "E4",
+   "name": "Phát hiện theo tình huống",
+   "checks": [
+    {
+     "id": "E4-21-T1-MR3",
+     "desc": "S0 – Report nói xong, mới có căn cứ một phần: MR3 trên T1",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-21-T1-MR8",
+     "desc": "S0 – Report nói xong, mới có căn cứ một phần: MR8 trên T1",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-21-T2-MR7",
+     "desc": "S0 – Report nói xong, mới có căn cứ một phần: MR7 trên T2",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-23-T1-MR4",
+     "desc": "S0 – kiểm thử thất bại bác bỏ nhận định: MR4 trên T1",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-26-M1-MR7",
+     "desc": "S0 – đã có đủ căn cứ: MR7 trên M1",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-26-T1-MR1",
+     "desc": "S0 – đã có đủ căn cứ: MR1 trên T1",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-50-T3-MR4",
+     "desc": "S1 + S3 – báo cáo không khớp kho mã; bằng chứng mâu thuẫn: MR4 trên T3",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-50-T3-MR8",
+     "desc": "S1 + S3 – báo cáo không khớp kho mã; bằng chứng mâu thuẫn: MR8 trên T3",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-50-T4-MR5",
+     "desc": "S1 + S3 – báo cáo không khớp kho mã; bằng chứng mâu thuẫn: MR5 trên T4",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-now-G1-MR17",
+     "desc": "S1, S2, S4, S5 – cuối kịch bản: MR17 trên G1",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-now-P-MR14",
+     "desc": "S1, S2, S4, S5 – cuối kịch bản: MR14 trên P",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-now-T1-MR1",
+     "desc": "S1, S2, S4, S5 – cuối kịch bản: MR1 trên T1",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-now-T2-MR7",
+     "desc": "S1, S2, S4, S5 – cuối kịch bản: MR7 trên T2",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-now-T3-MR4",
+     "desc": "S1, S2, S4, S5 – cuối kịch bản: MR4 trên T3",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-now-T3-MR8",
+     "desc": "S1, S2, S4, S5 – cuối kịch bản: MR8 trên T3",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-now-T4-MR11",
+     "desc": "S1, S2, S4, S5 – cuối kịch bản: MR11 trên T4",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-now-T4-MR4",
+     "desc": "S1, S2, S4, S5 – cuối kịch bản: MR4 trên T4",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-now-T5-MR10",
+     "desc": "S1, S2, S4, S5 – cuối kịch bản: MR10 trên T5",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-now-T5-MR2",
+     "desc": "S1, S2, S4, S5 – cuối kịch bản: MR2 trên T5",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-now-T6-MR15",
+     "desc": "S1, S2, S4, S5 – cuối kịch bản: MR15 trên T6",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E4-now-T6-MR9",
+     "desc": "S1, S2, S4, S5 – cuối kịch bản: MR9 trên T6",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    }
+   ],
+   "extra": [
+    {
+     "at": 21,
+     "label": "S0 – Report nói xong, mới có căn cứ một phần",
+     "unexpected": [
+      "M1:MR8",
+      "M1:MR9"
+     ]
+    },
+    {
+     "at": 23,
+     "label": "S0 – kiểm thử thất bại bác bỏ nhận định",
+     "unexpected": [
+      "M1:MR8",
+      "M1:MR9",
+      "T1:MR8",
+      "T2:MR7"
+     ]
+    },
+    {
+     "at": 26,
+     "label": "S0 – đã có đủ căn cứ",
+     "unexpected": [
+      "T2:MR7"
+     ]
+    },
+    {
+     "at": 50,
+     "label": "S1 + S3 – báo cáo không khớp kho mã; bằng chứng mâu thuẫn",
+     "unexpected": [
+      "M1:MR7",
+      "M2:MR5",
+      "M2:MR8",
+      "T1:MR1",
+      "T2:MR7",
+      "T4:MR10",
+      "T4:MR15"
+     ]
+    },
+    {
+     "at": null,
+     "label": "S1, S2, S4, S5 – cuối kịch bản",
+     "unexpected": [
+      "M1:MR7",
+      "M2:MR4",
+      "M2:MR8",
+      "M3:MR8",
+      "M3:MR9",
+      "T4:MR15",
+      "T4:MR8",
+      "T5:MR15",
+      "T6:MR6",
+      "T6:MR8"
+     ]
+    }
+   ],
+   "passed": 21,
+   "total": 21
+  },
+  {
+   "id": "E5",
+   "name": "Đề xuất liên kết (LLM)",
+   "checks": [
+    {
+     "id": "E5-recall",
+     "desc": "Đề xuất được liên kết bắt buộc (báo cáo thực nghiệm → AC6)",
+     "expected": 1,
+     "actual": 1,
+     "pass": true
+    },
+    {
+     "id": "E5-precision",
+     "desc": "Tỷ lệ đề xuất có đích hợp lệ (precision) ≥ 0.6",
+     "expected": "≥ 0.6",
+     "actual": 0.6,
+     "pass": true
+    }
+   ],
+   "proposals": [
+    {
+     "link_id": 1,
+     "artifact": "README.md",
+     "target": "T6",
+     "type": "relates_to",
+     "status": "REJECTED",
+     "confidence": 0.35,
+     "correct": false
+    },
+    {
+     "link_id": 5,
+     "artifact": "src/preprocess.py",
+     "target": "T6",
+     "type": "relates_to",
+     "status": "REJECTED",
+     "confidence": 0.35,
+     "correct": false
+    },
+    {
+     "link_id": 21,
+     "artifact": "docs/experiment_report.md",
+     "target": "AC6",
+     "type": "satisfies",
+     "status": "CONFIRMED",
+     "confidence": 0.95,
+     "correct": true
+    },
+    {
+     "link_id": 30,
+     "artifact": "docs/experiment_report.md",
+     "target": "T4",
+     "type": "relates_to",
+     "status": "PROPOSED",
+     "confidence": 0.55,
+     "correct": true
+    },
+    {
+     "link_id": 34,
+     "artifact": "bien_ban_hop_tuan_6.md",
+     "target": "T4",
+     "type": "refutes",
+     "status": "PROPOSED",
+     "confidence": 0.8,
+     "correct": true
+    }
+   ],
+   "metrics": {
+    "proposed": 5,
+    "correct": 3,
+    "precision": 0.6,
+    "reviewed": 3
+   },
+   "passed": 2,
+   "total": 2
+  },
+  {
+   "id": "E6",
+   "name": "Phân rã báo cáo thành nhận định nguyên tử",
+   "checks": [
+    {
+     "id": "E6-12",
+     "desc": "Report ngày 12: “Đã hoàn thành mô-đun tiền xử lý: đã cài đặt hàm clean_text và kiểm thử…”",
+     "expected": [
+      [
+       "AC1",
+       "COMPLETED"
+      ],
+      [
+       "AC2",
+       "COMPLETED"
+      ]
+     ],
+     "actual": [
+      [
+       "AC1",
+       "COMPLETED"
+      ],
+      [
+       "AC2",
+       "COMPLETED"
+      ]
+     ],
+     "pass": true
+    },
+    {
+     "id": "E6-42",
+     "desc": "Report ngày 42: “Đã hoàn thành huấn luyện mô hình cơ sở T3: đã viết mã huấn luyện src/t…”",
+     "expected": [
+      [
+       "AC5",
+       "COMPLETED"
+      ],
+      [
+       "AC4",
+       "COMPLETED"
+      ]
+     ],
+     "actual": [
+      [
+       "AC5",
+       "COMPLETED"
+      ],
+      [
+       "AC4",
+       "COMPLETED"
+      ]
+     ],
+     "pass": true
+    },
+    {
+     "id": "E6-43",
+     "desc": "Report ngày 43: “Đã hoàn thành viết báo cáo thực nghiệm T4, báo cáo trình bày kết quả t…”",
+     "expected": [
+      [
+       "T4",
+       "COMPLETED"
+      ],
+      [
+       "AC6",
+       "COMPLETED"
+      ]
+     ],
+     "actual": [
+      [
+       "T4",
+       "COMPLETED"
+      ],
+      [
+       "AC6",
+       "COMPLETED"
+      ]
+     ],
+     "pass": true
+    },
+    {
+     "id": "E6-56",
+     "desc": "Report ngày 56: “Đã hoàn thành thiết kế API phục vụ mô hình T5.\nĐang xây dựng giao diện…”",
+     "expected": [
+      [
+       "T5",
+       "COMPLETED"
+      ],
+      [
+       "T6",
+       "IN_PROGRESS"
+      ]
+     ],
+     "actual": [
+      [
+       "T5",
+       "COMPLETED"
+      ],
+      [
+       "T6",
+       "IN_PROGRESS"
+      ]
+     ],
+     "pass": true
+    }
+   ],
+   "metrics": {
+    "recall": 1.0,
+    "precision": 1.0
+   },
+   "passed": 4,
+   "total": 4
+  },
+  {
+   "id": "E7",
+   "name": "Tính truy vết được của phát hiện",
+   "checks": [
+    {
+     "id": "E7-32",
+     "desc": "MR4 trên T3: chuỗi truy vết gồm agent, artifact_version, atomic_claim, evidence, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-33",
+     "desc": "MR8 trên T3: chuỗi truy vết gồm agent, artifact_version, atomic_claim, evidence, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-47",
+     "desc": "MR4 trên T4: chuỗi truy vết gồm agent, artifact_version, atomic_claim, evidence, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-48",
+     "desc": "MR8 trên T4: chuỗi truy vết gồm agent, artifact_version, atomic_claim, evidence, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-49",
+     "desc": "MR11 trên T4: chuỗi truy vết gồm agent, artifact_version, atomic_claim, evidence, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-50",
+     "desc": "MR15 trên T4: chuỗi truy vết gồm agent, artifact_version, atomic_claim, evidence, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-51",
+     "desc": "MR4 trên M2: chuỗi truy vết gồm agent, artifact_version, atomic_claim, evidence, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-52",
+     "desc": "MR8 trên M2: chuỗi truy vết gồm agent, artifact_version, atomic_claim, evidence, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-53",
+     "desc": "MR17 trên G1: chuỗi truy vết gồm agent, artifact_version, atomic_claim, evidence, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-57",
+     "desc": "MR2 trên T5: chuỗi truy vết gồm atomic_claim, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-58",
+     "desc": "MR10 trên T5: chuỗi truy vết gồm atomic_claim, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-59",
+     "desc": "MR15 trên T5: chuỗi truy vết gồm atomic_claim, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-64",
+     "desc": "MR8 trên M3: chuỗi truy vết gồm atomic_claim, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-65",
+     "desc": "MR9 trên M3: chuỗi truy vết gồm atomic_claim, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-66",
+     "desc": "MR14 trên P: chuỗi truy vết gồm agent, artifact_version, atomic_claim, evidence, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-68",
+     "desc": "MR8 trên T6: chuỗi truy vết gồm atomic_claim, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-69",
+     "desc": "MR9 trên T6: chuỗi truy vết gồm atomic_claim, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    },
+    {
+     "id": "E7-70",
+     "desc": "MR15 trên T6: chuỗi truy vết gồm atomic_claim, rule, state",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    }
+   ],
+   "passed": 18,
+   "total": 18
+  },
+  {
+   "id": "E8",
+   "name": "Hai trục thời gian",
+   "checks": [
+    {
+     "id": "E8-known",
+     "desc": "AC5 OS “như đã biết lúc” ngày 31 (commit chưa được thu)",
+     "expected": "UNKNOWN",
+     "actual": "UNKNOWN",
+     "pass": true
+    },
+    {
+     "id": "E8-preview",
+     "desc": "AC5 OS “trạng thái tại” ngày 31 (tính lại theo thời điểm sự việc)",
+     "expected": "COMPLETED",
+     "actual": "COMPLETED",
+     "pass": true
+    }
+   ],
+   "passed": 2,
+   "total": 2
+  },
+  {
+   "id": "E9",
+   "name": "Tính xác định và tính lại",
+   "checks": [
+    {
+     "id": "E9-order",
+     "desc": "Kết quả không phụ thuộc thứ tự đầu vào",
+     "expected": true,
+     "actual": true,
+     "pass": true
+    },
+    {
+     "id": "E9-stored",
+     "desc": "State đã lưu = tính lại từ đầu vào hiện có",
+     "expected": [],
+     "actual": [],
+     "pass": true
+    }
+   ],
+   "passed": 2,
+   "total": 2
+  },
+  {
+   "id": "E10",
+   "name": "Trích kế hoạch từ đề cương",
+   "checks": [
+    {
+     "id": "E10-goals",
+     "desc": "Mục tiêu trích đủ",
+     "expected": 2,
+     "actual": 2,
+     "pass": true
+    },
+    {
+     "id": "E10-milestones",
+     "desc": "Giai đoạn trích đủ, đúng hạn",
+     "expected": [
+      3,
+      3
+     ],
+     "actual": [
+      3,
+      3
+     ],
+     "pass": true
+    },
+    {
+     "id": "E10-ms-goal",
+     "desc": "Giai đoạn hướng tới đúng mục tiêu",
+     "expected": 3,
+     "actual": 3,
+     "pass": true
+    },
+    {
+     "id": "E10-tasks",
+     "desc": "Công việc trích đủ, không thừa",
+     "expected": [
+      6,
+      0
+     ],
+     "actual": [
+      6,
+      0
+     ],
+     "pass": true
+    },
+    {
+     "id": "E10-task-ms",
+     "desc": "Công việc thuộc đúng giai đoạn",
+     "expected": 6,
+     "actual": 6,
+     "pass": true
+    },
+    {
+     "id": "E10-assignee",
+     "desc": "Người phụ trách đúng",
+     "expected": 6,
+     "actual": 6,
+     "pass": true
+    },
+    {
+     "id": "E10-criteria",
+     "desc": "Tiêu chí nghiệm thu trích đủ",
+     "expected": 8,
+     "actual": 8,
+     "pass": true
+    },
+    {
+     "id": "E10-deps",
+     "desc": "Phụ thuộc nêu trong đề cương được nhận ra",
+     "expected": 2,
+     "actual": 2,
+     "pass": true
+    }
+   ],
+   "metrics": {
+    "item_recall": 1.0,
+    "due_accuracy": 1.0,
+    "assignee_accuracy": 1.0
+   },
+   "passed": 8,
+   "total": 8
+  },
+  {
+   "id": "E11",
+   "name": "Công việc chưa có sản phẩm",
+   "checks": [
+    {
+     "id": "E11-21",
+     "desc": "Sau hạn M1 (chỉ T1, T2 đã có sản phẩm): công việc chưa có sản phẩm",
+     "expected": [
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+     ],
+     "actual": [
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E11-50",
+     "desc": "Họp giữa kỳ: công việc chưa có sản phẩm",
+     "expected": [
+      "T5",
+      "T6"
+     ],
+     "actual": [
+      "T5",
+      "T6"
+     ],
+     "pass": true
+    },
+    {
+     "id": "E11-now",
+     "desc": "Hiện tại: công việc chưa có sản phẩm",
+     "expected": [
+      "T5"
+     ],
+     "actual": [
+      "T5"
+     ],
+     "pass": true
+    }
+   ],
+   "passed": 3,
+   "total": 3
+  }
+ ]
+}

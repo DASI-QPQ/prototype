@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f7fa" />
+    <link rel="icon" href="/favicon.svg" />
+    <title>EGRS – Nguyên mẫu giám sát đề tài dựa trên bằng chứng</title>
+    <script>
+      // Áp chế độ sáng/tối trước khi vẽ trang để không nháy (xem src/lib/theme.js).
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem("egrs-theme"); } catch (e) {}
+        if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+        document.querySelector('meta[name="theme-color"]').setAttribute("content", t === "dark" ? "#0f172a" : "#f5f7fa");
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

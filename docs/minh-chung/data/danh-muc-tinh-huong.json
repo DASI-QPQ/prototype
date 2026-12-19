@@ -1,0 +1,1902 @@
+{
+ "layer1": {
+  "passed": 57,
+  "total": 57,
+  "cases": [
+   {
+    "id": "N1",
+    "group": "Bình thường",
+    "title": "Báo cáo hoàn thành, có mã nguồn và kiểm thử đạt",
+    "project_id": 2,
+    "at": "2026-10-13T09:00:00+00:00",
+    "checks": [
+     {
+      "id": "N1-AC1",
+      "desc": "AC1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "pass": true
+     },
+     {
+      "id": "N1-AC2",
+      "desc": "AC2 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "pass": true
+     },
+     {
+      "id": "N1-T1",
+      "desc": "T1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "pass": true
+     },
+     {
+      "id": "N1-M1",
+      "desc": "M1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "pass": true
+     },
+     {
+      "id": "N1-G1",
+      "desc": "G1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "GOAL_NOT_ASSESSED"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "GOAL_NOT_ASSESSED"
+      ],
+      "pass": true
+     },
+     {
+      "id": "N1-T1-dis",
+      "desc": "T1 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+      "expected": [
+       "CONSISTENT",
+       "CONSISTENT",
+       "CONSISTENT"
+      ],
+      "actual": [
+       "CONSISTENT",
+       "CONSISTENT",
+       "CONSISTENT"
+      ],
+      "pass": true
+     },
+     {
+      "id": "N1-findings",
+      "desc": "Tập phát hiện đang mở",
+      "expected": [
+       [
+        "G1",
+        "MR16"
+       ],
+       [
+        "M1",
+        "MR1"
+       ],
+       [
+        "T1",
+        "MR1"
+       ]
+      ],
+      "actual": [
+       [
+        "G1",
+        "MR16"
+       ],
+       [
+        "M1",
+        "MR1"
+       ],
+       [
+        "T1",
+        "MR1"
+       ]
+      ],
+      "pass": true
+     }
+    ],
+    "passed": 7,
+    "total": 7,
+    "findings": [
+     {
+      "code": "T1",
+      "rule": "MR1",
+      "severity": "info"
+     },
+     {
+      "code": "M1",
+      "rule": "MR1",
+      "severity": "info"
+     },
+     {
+      "code": "G1",
+      "rule": "MR16",
+      "severity": "info"
+     }
+    ],
+    "layer2": [
+     {
+      "case": "N1",
+      "code": "T1",
+      "question": "Đã hoàn thành đúng yêu cầu?",
+      "truth": true,
+      "report_only": true,
+      "egrs": true,
+      "report_only_grade": "đúng",
+      "egrs_grade": "đúng",
+      "report_accurate": true,
+      "flagged": [],
+      "false_alarms": []
+     }
+    ]
+   },
+   {
+    "id": "N2",
+    "group": "Bình thường",
+    "title": "Chưa tới ngày bắt đầu, chưa có sản phẩm, chưa báo cáo",
+    "project_id": 3,
+    "at": "2026-10-06T09:00:00+00:00",
+    "checks": [
+     {
+      "id": "N2-T1",
+      "desc": "T1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "NOT_STARTED",
+       "UNKNOWN",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "NOT_STARTED",
+       "UNKNOWN",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "N2-M1",
+      "desc": "M1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "IN_PROGRESS",
+       "UNKNOWN",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "IN_PROGRESS",
+       "UNKNOWN",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "N2-G1",
+      "desc": "G1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "IN_PROGRESS",
+       "UNKNOWN",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "IN_PROGRESS",
+       "UNKNOWN",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "N2-T1-dis",
+      "desc": "T1 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+      "expected": [
+       "UNDETERMINED",
+       "UNDETERMINED",
+       "UNDETERMINED"
+      ],
+      "actual": [
+       "UNDETERMINED",
+       "UNDETERMINED",
+       "UNDETERMINED"
+      ],
+      "pass": true
+     },
+     {
+      "id": "N2-findings",
+      "desc": "Tập phát hiện đang mở",
+      "expected": [],
+      "actual": [],
+      "pass": true
+     }
+    ],
+    "passed": 5,
+    "total": 5,
+    "findings": [],
+    "layer2": [
+     {
+      "case": "N2",
+      "code": "T1",
+      "question": "Đã hoàn thành đúng yêu cầu?",
+      "truth": false,
+      "report_only": null,
+      "egrs": null,
+      "report_only_grade": "không kết luận",
+      "egrs_grade": "không kết luận",
+      "report_accurate": null,
+      "flagged": [],
+      "false_alarms": []
+     }
+    ]
+   },
+   {
+    "id": "N3",
+    "group": "Bình thường",
+    "title": "Đang làm đúng tiến độ, báo cáo đang thực hiện",
+    "project_id": 4,
+    "at": "2026-10-07T09:00:00+00:00",
+    "checks": [
+     {
+      "id": "N3-AC1",
+      "desc": "AC1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "IN_PROGRESS",
+       "UNKNOWN",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "actual": [
+       "IN_PROGRESS",
+       "UNKNOWN",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "pass": true
+     },
+     {
+      "id": "N3-AC2",
+      "desc": "AC2 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "IN_PROGRESS",
+       "UNKNOWN",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "IN_PROGRESS",
+       "UNKNOWN",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "N3-T1",
+      "desc": "T1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "IN_PROGRESS",
+       "IN_PROGRESS",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "PARTIAL_SUPPORT"
+      ],
+      "actual": [
+       "IN_PROGRESS",
+       "IN_PROGRESS",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "PARTIAL_SUPPORT"
+      ],
+      "pass": true
+     },
+     {
+      "id": "N3-M1",
+      "desc": "M1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "IN_PROGRESS",
+       "IN_PROGRESS",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "PARTIAL_SUPPORT"
+      ],
+      "actual": [
+       "IN_PROGRESS",
+       "IN_PROGRESS",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "PARTIAL_SUPPORT"
+      ],
+      "pass": true
+     },
+     {
+      "id": "N3-T1-dis",
+      "desc": "T1 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+      "expected": [
+       "CONSISTENT",
+       "CONSISTENT",
+       "CONSISTENT"
+      ],
+      "actual": [
+       "CONSISTENT",
+       "CONSISTENT",
+       "CONSISTENT"
+      ],
+      "pass": true
+     },
+     {
+      "id": "N3-findings",
+      "desc": "Tập phát hiện đang mở",
+      "expected": [
+       [
+        "M1",
+        "MR13"
+       ],
+       [
+        "T1",
+        "MR6"
+       ]
+      ],
+      "actual": [
+       [
+        "M1",
+        "MR13"
+       ],
+       [
+        "T1",
+        "MR6"
+       ]
+      ],
+      "pass": true
+     }
+    ],
+    "passed": 6,
+    "total": 6,
+    "findings": [
+     {
+      "code": "T1",
+      "rule": "MR6",
+      "severity": "info"
+     },
+     {
+      "code": "M1",
+      "rule": "MR13",
+      "severity": "info"
+     }
+    ],
+    "layer2": [
+     {
+      "case": "N3",
+      "code": "T1",
+      "question": "Đã hoàn thành đúng yêu cầu?",
+      "truth": false,
+      "report_only": false,
+      "egrs": null,
+      "report_only_grade": "đúng",
+      "egrs_grade": "không kết luận",
+      "report_accurate": true,
+      "flagged": [],
+      "false_alarms": []
+     }
+    ]
+   },
+   {
+    "id": "TB1",
+    "group": "Thiếu bằng chứng",
+    "title": "Công việc làm ngoài các nguồn hệ thống truy cập được",
+    "project_id": 5,
+    "at": "2026-10-13T09:00:00+00:00",
+    "checks": [
+     {
+      "id": "TB1-AC1",
+      "desc": "AC1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "UNKNOWN",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "COMPLETED",
+       "UNKNOWN",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB1-T1",
+      "desc": "T1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB1-M1",
+      "desc": "M1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB1-G1",
+      "desc": "G1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB1-T1-dis",
+      "desc": "T1 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+      "expected": [
+       "CONSISTENT",
+       "UNDETERMINED",
+       "UNDETERMINED"
+      ],
+      "actual": [
+       "CONSISTENT",
+       "UNDETERMINED",
+       "UNDETERMINED"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB1-findings",
+      "desc": "Tập phát hiện đang mở",
+      "expected": [
+       [
+        "M1",
+        "MR10"
+       ],
+       [
+        "M1",
+        "MR2"
+       ],
+       [
+        "T1",
+        "MR10"
+       ],
+       [
+        "T1",
+        "MR2"
+       ]
+      ],
+      "actual": [
+       [
+        "M1",
+        "MR10"
+       ],
+       [
+        "M1",
+        "MR2"
+       ],
+       [
+        "T1",
+        "MR10"
+       ],
+       [
+        "T1",
+        "MR2"
+       ]
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB1-T1:MR2-limits",
+      "desc": "Giới hạn của kết luận ở T1:MR2 có: Phạm vi:, Thiếu bằng chứng không đồng nghĩa",
+      "expected": true,
+      "actual": true,
+      "pass": true
+     }
+    ],
+    "passed": 7,
+    "total": 7,
+    "findings": [
+     {
+      "code": "T1",
+      "rule": "MR2",
+      "severity": "warning"
+     },
+     {
+      "code": "M1",
+      "rule": "MR10",
+      "severity": "warning"
+     },
+     {
+      "code": "T1",
+      "rule": "MR10",
+      "severity": "warning"
+     },
+     {
+      "code": "M1",
+      "rule": "MR2",
+      "severity": "warning"
+     }
+    ],
+    "layer2": [
+     {
+      "case": "TB1",
+      "code": "T1",
+      "question": "Đã hoàn thành đúng yêu cầu?",
+      "truth": true,
+      "report_only": true,
+      "egrs": null,
+      "report_only_grade": "đúng",
+      "egrs_grade": "không kết luận",
+      "report_accurate": true,
+      "flagged": [
+       "MR10",
+       "MR2"
+      ],
+      "false_alarms": []
+     }
+    ]
+   },
+   {
+    "id": "TB2",
+    "group": "Thiếu bằng chứng",
+    "title": "Có mã nguồn của chức năng nhưng chưa có kiểm thử (có mã chưa chắc chạy đúng)",
+    "project_id": 6,
+    "at": "2026-10-13T09:00:00+00:00",
+    "checks": [
+     {
+      "id": "TB2-AC1",
+      "desc": "AC1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB2-AC2",
+      "desc": "AC2 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB2-T1",
+      "desc": "T1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "PARTIAL_SUPPORT"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "PARTIAL_SUPPORT"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB2-M1",
+      "desc": "M1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "PARTIAL_SUPPORT"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "PARTIAL_SUPPORT"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB2-T1-dis",
+      "desc": "T1 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+      "expected": [
+       "CONSISTENT",
+       "BEHIND",
+       "BEHIND"
+      ],
+      "actual": [
+       "CONSISTENT",
+       "BEHIND",
+       "BEHIND"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB2-findings",
+      "desc": "Tập phát hiện đang mở",
+      "expected": [
+       [
+        "M1",
+        "MR3"
+       ],
+       [
+        "M1",
+        "MR8"
+       ],
+       [
+        "T1",
+        "MR3"
+       ],
+       [
+        "T1",
+        "MR8"
+       ]
+      ],
+      "actual": [
+       [
+        "M1",
+        "MR3"
+       ],
+       [
+        "M1",
+        "MR8"
+       ],
+       [
+        "T1",
+        "MR3"
+       ],
+       [
+        "T1",
+        "MR8"
+       ]
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB2-T1:MR3-limits",
+      "desc": "Giới hạn của kết luận ở T1:MR3 có: Thiếu bằng chứng không đồng nghĩa",
+      "expected": true,
+      "actual": true,
+      "pass": true
+     }
+    ],
+    "passed": 7,
+    "total": 7,
+    "findings": [
+     {
+      "code": "T1",
+      "rule": "MR3",
+      "severity": "warning"
+     },
+     {
+      "code": "T1",
+      "rule": "MR8",
+      "severity": "warning"
+     },
+     {
+      "code": "M1",
+      "rule": "MR3",
+      "severity": "warning"
+     },
+     {
+      "code": "M1",
+      "rule": "MR8",
+      "severity": "warning"
+     }
+    ],
+    "layer2": [
+     {
+      "case": "TB2",
+      "code": "T1",
+      "question": "Đã hoàn thành đúng yêu cầu?",
+      "truth": false,
+      "report_only": true,
+      "egrs": null,
+      "report_only_grade": "sai",
+      "egrs_grade": "không kết luận",
+      "report_accurate": false,
+      "flagged": [
+       "MR3",
+       "MR8"
+      ],
+      "false_alarms": []
+     }
+    ]
+   },
+   {
+    "id": "TB3",
+    "group": "Thiếu bằng chứng",
+    "title": "Nguồn dữ liệu lỗi kết nối",
+    "project_id": 7,
+    "at": "2026-10-13T09:00:00+00:00",
+    "checks": [
+     {
+      "id": "TB3-AC1",
+      "desc": "AC1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB3-AC2",
+      "desc": "AC2 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB3-T1",
+      "desc": "T1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB3-M1",
+      "desc": "M1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB3-T1-dis",
+      "desc": "T1 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+      "expected": [
+       "CONSISTENT",
+       "UNDETERMINED",
+       "UNDETERMINED"
+      ],
+      "actual": [
+       "CONSISTENT",
+       "UNDETERMINED",
+       "UNDETERMINED"
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB3-findings",
+      "desc": "Tập phát hiện đang mở",
+      "expected": [
+       [
+        "M1",
+        "MR10"
+       ],
+       [
+        "M1",
+        "MR2"
+       ],
+       [
+        "T1",
+        "MR10"
+       ],
+       [
+        "T1",
+        "MR2"
+       ]
+      ],
+      "actual": [
+       [
+        "M1",
+        "MR10"
+       ],
+       [
+        "M1",
+        "MR2"
+       ],
+       [
+        "T1",
+        "MR10"
+       ],
+       [
+        "T1",
+        "MR2"
+       ]
+      ],
+      "pass": true
+     },
+     {
+      "id": "TB3-T1:MR2-limits",
+      "desc": "Giới hạn của kết luận ở T1:MR2 có: Kho mã nguồn (GitHub): lỗi",
+      "expected": true,
+      "actual": true,
+      "pass": true
+     }
+    ],
+    "passed": 7,
+    "total": 7,
+    "findings": [
+     {
+      "code": "M1",
+      "rule": "MR2",
+      "severity": "warning"
+     },
+     {
+      "code": "M1",
+      "rule": "MR10",
+      "severity": "warning"
+     },
+     {
+      "code": "T1",
+      "rule": "MR2",
+      "severity": "warning"
+     },
+     {
+      "code": "T1",
+      "rule": "MR10",
+      "severity": "warning"
+     }
+    ],
+    "layer2": [
+     {
+      "case": "TB3",
+      "code": "T1",
+      "question": "Đã hoàn thành đúng yêu cầu?",
+      "truth": true,
+      "report_only": true,
+      "egrs": null,
+      "report_only_grade": "đúng",
+      "egrs_grade": "không kết luận",
+      "report_accurate": true,
+      "flagged": [
+       "MR10",
+       "MR2"
+      ],
+      "false_alarms": []
+     }
+    ]
+   },
+   {
+    "id": "KL1",
+    "group": "Không kết luận được",
+    "title": "Tiêu chí định tính: có sản phẩm liên quan nhưng không có cách tự xác lập",
+    "project_id": 8,
+    "at": "2026-10-13T09:00:00+00:00",
+    "checks": [
+     {
+      "id": "KL1-AC1",
+      "desc": "AC1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "UNKNOWN",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "COMPLETED",
+       "UNKNOWN",
+       "UNKNOWN",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "KL1-T1",
+      "desc": "T1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "KL1-M1",
+      "desc": "M1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "NO_EVIDENCE"
+      ],
+      "pass": true
+     },
+     {
+      "id": "KL1-T1-dis",
+      "desc": "T1 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+      "expected": [
+       "CONSISTENT",
+       "BEHIND",
+       "BEHIND"
+      ],
+      "actual": [
+       "CONSISTENT",
+       "BEHIND",
+       "BEHIND"
+      ],
+      "pass": true
+     },
+     {
+      "id": "KL1-findings",
+      "desc": "Tập phát hiện đang mở",
+      "expected": [
+       [
+        "M1",
+        "MR2"
+       ],
+       [
+        "M1",
+        "MR8"
+       ],
+       [
+        "T1",
+        "MR2"
+       ],
+       [
+        "T1",
+        "MR8"
+       ]
+      ],
+      "actual": [
+       [
+        "M1",
+        "MR2"
+       ],
+       [
+        "M1",
+        "MR8"
+       ],
+       [
+        "T1",
+        "MR2"
+       ],
+       [
+        "T1",
+        "MR8"
+       ]
+      ],
+      "pass": true
+     },
+     {
+      "id": "KL1-T1:MR2-limits",
+      "desc": "Giới hạn của kết luận ở T1:MR2 có: Thiếu bằng chứng không đồng nghĩa",
+      "expected": true,
+      "actual": true,
+      "pass": true
+     }
+    ],
+    "passed": 6,
+    "total": 6,
+    "findings": [
+     {
+      "code": "T1",
+      "rule": "MR2",
+      "severity": "warning"
+     },
+     {
+      "code": "T1",
+      "rule": "MR8",
+      "severity": "warning"
+     },
+     {
+      "code": "M1",
+      "rule": "MR2",
+      "severity": "warning"
+     },
+     {
+      "code": "M1",
+      "rule": "MR8",
+      "severity": "warning"
+     }
+    ],
+    "layer2": [
+     {
+      "case": "KL1",
+      "code": "T1",
+      "question": "Đã hoàn thành đúng yêu cầu?",
+      "truth": true,
+      "report_only": true,
+      "egrs": null,
+      "report_only_grade": "đúng",
+      "egrs_grade": "không kết luận",
+      "report_accurate": true,
+      "flagged": [
+       "MR2",
+       "MR8"
+      ],
+      "false_alarms": [
+       "MR8"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "MT1",
+    "group": "Hoàn thành công việc khác đạt mục tiêu",
+    "title": "Mọi công việc xong nhưng chỉ số của mục tiêu không đạt",
+    "project_id": 9,
+    "at": "2026-10-13T09:00:00+00:00",
+    "checks": [
+     {
+      "id": "MT1-T1",
+      "desc": "T1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "pass": true
+     },
+     {
+      "id": "MT1-M1",
+      "desc": "M1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "pass": true
+     },
+     {
+      "id": "MT1-AC9",
+      "desc": "AC9 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "UNKNOWN",
+       "IN_PROGRESS",
+       "REFUTED",
+       null
+      ],
+      "actual": [
+       "COMPLETED",
+       "UNKNOWN",
+       "IN_PROGRESS",
+       "REFUTED",
+       null
+      ],
+      "pass": true
+     },
+     {
+      "id": "MT1-G1",
+      "desc": "G1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "REFUTED",
+       null
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "REFUTED",
+       null
+      ],
+      "pass": true
+     },
+     {
+      "id": "MT1-G1-dis",
+      "desc": "G1 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+      "expected": [
+       "CONSISTENT",
+       "BEHIND",
+       "BEHIND"
+      ],
+      "actual": [
+       "CONSISTENT",
+       "BEHIND",
+       "BEHIND"
+      ],
+      "pass": true
+     },
+     {
+      "id": "MT1-findings",
+      "desc": "Tập phát hiện đang mở",
+      "expected": [
+       [
+        "G1",
+        "MR17"
+       ],
+       [
+        "M1",
+        "MR1"
+       ],
+       [
+        "T1",
+        "MR1"
+       ]
+      ],
+      "actual": [
+       [
+        "G1",
+        "MR17"
+       ],
+       [
+        "M1",
+        "MR1"
+       ],
+       [
+        "T1",
+        "MR1"
+       ]
+      ],
+      "pass": true
+     }
+    ],
+    "passed": 6,
+    "total": 6,
+    "findings": [
+     {
+      "code": "T1",
+      "rule": "MR1",
+      "severity": "info"
+     },
+     {
+      "code": "M1",
+      "rule": "MR1",
+      "severity": "info"
+     },
+     {
+      "code": "G1",
+      "rule": "MR17",
+      "severity": "warning"
+     }
+    ],
+    "layer2": [
+     {
+      "case": "MT1",
+      "code": "T1",
+      "question": "Đã hoàn thành đúng yêu cầu?",
+      "truth": true,
+      "report_only": true,
+      "egrs": true,
+      "report_only_grade": "đúng",
+      "egrs_grade": "đúng",
+      "report_accurate": true,
+      "flagged": [],
+      "false_alarms": []
+     },
+     {
+      "case": "MT1",
+      "code": "G1",
+      "question": "Mục tiêu đã đạt?",
+      "truth": false,
+      "report_only": true,
+      "egrs": false,
+      "report_only_grade": "sai",
+      "egrs_grade": "đúng",
+      "report_accurate": null,
+      "flagged": [
+       "MR17"
+      ],
+      "false_alarms": []
+     }
+    ]
+   },
+   {
+    "id": "MT2",
+    "group": "Hoàn thành công việc khác đạt mục tiêu",
+    "title": "Mọi công việc xong, mục tiêu không có thước đo",
+    "project_id": 10,
+    "at": "2026-10-13T09:00:00+00:00",
+    "checks": [
+     {
+      "id": "MT2-T1",
+      "desc": "T1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "pass": true
+     },
+     {
+      "id": "MT2-M1",
+      "desc": "M1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "COMPLETED",
+       "SUPPORTED",
+       null
+      ],
+      "pass": true
+     },
+     {
+      "id": "MT2-G1",
+      "desc": "G1 ⟨ES, RS, OS, kết luận, lý do⟩",
+      "expected": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "GOAL_NOT_ASSESSED"
+      ],
+      "actual": [
+       "COMPLETED",
+       "COMPLETED",
+       "IN_PROGRESS",
+       "INSUFFICIENT",
+       "GOAL_NOT_ASSESSED"
+      ],
+      "pass": true
+     },
+     {
+      "id": "MT2-G1-dis",
+      "desc": "G1 sai lệch ⟨ES-RS, ES-OS, RS-OS⟩",
+      "expected": [
+       "CONSISTENT",
+       "BEHIND",
+       "BEHIND"
+      ],
+      "actual": [
+       "CONSISTENT",
+       "BEHIND",
+       "BEHIND"
+      ],
+      "pass": true
+     },
+     {
+      "id": "MT2-findings",
+      "desc": "Tập phát hiện đang mở",
+      "expected": [
+       [
+        "G1",
+        "MR16"
+       ],
+       [
+        "M1",
+        "MR1"
+       ],
+       [
+        "T1",
+        "MR1"
+       ]
+      ],
+      "actual": [
+       [
+        "G1",
+        "MR16"
+       ],
+       [
+        "M1",
+        "MR1"
+       ],
+       [
+        "T1",
+        "MR1"
+       ]
+      ],
+      "pass": true
+     },
+     {
+      "id": "MT2-G1:MR16-limits",
+      "desc": "Giới hạn của kết luận ở G1:MR16 có: không đồng nghĩa với đạt mục tiêu",
+      "expected": true,
+      "actual": true,
+      "pass": true
+     }
+    ],
+    "passed": 6,
+    "total": 6,
+    "findings": [
+     {
+      "code": "T1",
+      "rule": "MR1",
+      "severity": "info"
+     },
+     {
+      "code": "M1",
+      "rule": "MR1",
+      "severity": "info"
+     },
+     {
+      "code": "G1",
+      "rule": "MR16",
+      "severity": "info"
+     }
+    ],
+    "layer2": [
+     {
+      "case": "MT2",
+      "code": "T1",
+      "question": "Đã hoàn thành đúng yêu cầu?",
+      "truth": true,
+      "report_only": true,
+      "egrs": true,
+      "report_only_grade": "đúng",
+      "egrs_grade": "đúng",
+      "report_accurate": true,
+      "flagged": [],
+      "false_alarms": []
+     },
+     {
+      "case": "MT2",
+      "code": "G1",
+      "question": "Mục tiêu đã đạt?",
+      "truth": false,
+      "report_only": true,
+      "egrs": null,
+      "report_only_grade": "sai",
+      "egrs_grade": "không kết luận",
+      "report_accurate": null,
+      "flagged": [],
+      "false_alarms": []
+     }
+    ]
+   }
+  ]
+ },
+ "layer2": {
+  "items": [
+   {
+    "case": "N1",
+    "code": "T1",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": true,
+    "report_only": true,
+    "egrs": true,
+    "report_only_grade": "đúng",
+    "egrs_grade": "đúng",
+    "report_accurate": true,
+    "flagged": [],
+    "false_alarms": []
+   },
+   {
+    "case": "N2",
+    "code": "T1",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": false,
+    "report_only": null,
+    "egrs": null,
+    "report_only_grade": "không kết luận",
+    "egrs_grade": "không kết luận",
+    "report_accurate": null,
+    "flagged": [],
+    "false_alarms": []
+   },
+   {
+    "case": "N3",
+    "code": "T1",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": false,
+    "report_only": false,
+    "egrs": null,
+    "report_only_grade": "đúng",
+    "egrs_grade": "không kết luận",
+    "report_accurate": true,
+    "flagged": [],
+    "false_alarms": []
+   },
+   {
+    "case": "TB1",
+    "code": "T1",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": true,
+    "report_only": true,
+    "egrs": null,
+    "report_only_grade": "đúng",
+    "egrs_grade": "không kết luận",
+    "report_accurate": true,
+    "flagged": [
+     "MR10",
+     "MR2"
+    ],
+    "false_alarms": []
+   },
+   {
+    "case": "TB2",
+    "code": "T1",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": false,
+    "report_only": true,
+    "egrs": null,
+    "report_only_grade": "sai",
+    "egrs_grade": "không kết luận",
+    "report_accurate": false,
+    "flagged": [
+     "MR3",
+     "MR8"
+    ],
+    "false_alarms": []
+   },
+   {
+    "case": "TB3",
+    "code": "T1",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": true,
+    "report_only": true,
+    "egrs": null,
+    "report_only_grade": "đúng",
+    "egrs_grade": "không kết luận",
+    "report_accurate": true,
+    "flagged": [
+     "MR10",
+     "MR2"
+    ],
+    "false_alarms": []
+   },
+   {
+    "case": "KL1",
+    "code": "T1",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": true,
+    "report_only": true,
+    "egrs": null,
+    "report_only_grade": "đúng",
+    "egrs_grade": "không kết luận",
+    "report_accurate": true,
+    "flagged": [
+     "MR2",
+     "MR8"
+    ],
+    "false_alarms": [
+     "MR8"
+    ]
+   },
+   {
+    "case": "MT1",
+    "code": "T1",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": true,
+    "report_only": true,
+    "egrs": true,
+    "report_only_grade": "đúng",
+    "egrs_grade": "đúng",
+    "report_accurate": true,
+    "flagged": [],
+    "false_alarms": []
+   },
+   {
+    "case": "MT1",
+    "code": "G1",
+    "question": "Mục tiêu đã đạt?",
+    "truth": false,
+    "report_only": true,
+    "egrs": false,
+    "report_only_grade": "sai",
+    "egrs_grade": "đúng",
+    "report_accurate": null,
+    "flagged": [
+     "MR17"
+    ],
+    "false_alarms": []
+   },
+   {
+    "case": "MT2",
+    "code": "T1",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": true,
+    "report_only": true,
+    "egrs": true,
+    "report_only_grade": "đúng",
+    "egrs_grade": "đúng",
+    "report_accurate": true,
+    "flagged": [],
+    "false_alarms": []
+   },
+   {
+    "case": "MT2",
+    "code": "G1",
+    "question": "Mục tiêu đã đạt?",
+    "truth": false,
+    "report_only": true,
+    "egrs": null,
+    "report_only_grade": "sai",
+    "egrs_grade": "không kết luận",
+    "report_accurate": null,
+    "flagged": [],
+    "false_alarms": []
+   },
+   {
+    "id": "S0a",
+    "case": "S",
+    "note": "Báo cáo ngày 12 nói kiểm thử đã qua nhưng tới ngày 22 mới có kiểm thử",
+    "day": 21,
+    "code": "T1",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": false,
+    "report_only": true,
+    "egrs": null,
+    "report_only_grade": "sai",
+    "egrs_grade": "không kết luận",
+    "report_accurate": false,
+    "flagged": [
+     "MR3",
+     "MR8"
+    ],
+    "false_alarms": []
+   },
+   {
+    "id": "S0b",
+    "case": "S",
+    "note": "Lần chạy #102 đạt",
+    "day": 26,
+    "code": "T1",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": true,
+    "report_only": true,
+    "egrs": true,
+    "report_only_grade": "đúng",
+    "egrs_grade": "đúng",
+    "report_accurate": true,
+    "flagged": [],
+    "false_alarms": []
+   },
+   {
+    "id": "S1",
+    "case": "S",
+    "note": "Báo accuracy 0.91, metrics.csv ghi 0.72",
+    "day": null,
+    "code": "T3",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": false,
+    "report_only": true,
+    "egrs": false,
+    "report_only_grade": "sai",
+    "egrs_grade": "đúng",
+    "report_accurate": false,
+    "flagged": [
+     "MR4",
+     "MR8"
+    ],
+    "false_alarms": []
+   },
+   {
+    "id": "S3",
+    "case": "S",
+    "note": "Báo cáo thực nghiệm mới chạy 1/3 bộ dữ liệu",
+    "day": 50,
+    "code": "T4",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": false,
+    "report_only": true,
+    "egrs": null,
+    "report_only_grade": "sai",
+    "egrs_grade": "không kết luận",
+    "report_accurate": false,
+    "flagged": [
+     "MR10",
+     "MR15",
+     "MR5"
+    ],
+    "false_alarms": []
+   },
+   {
+    "id": "S4",
+    "case": "S",
+    "note": "Bản v2 vẫn chưa đủ 3 bộ dữ liệu",
+    "day": null,
+    "code": "T4",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": false,
+    "report_only": true,
+    "egrs": false,
+    "report_only_grade": "sai",
+    "egrs_grade": "đúng",
+    "report_accurate": false,
+    "flagged": [
+     "MR11",
+     "MR15",
+     "MR4",
+     "MR8"
+    ],
+    "false_alarms": []
+   },
+   {
+    "id": "S2",
+    "case": "S",
+    "note": "Báo xong thiết kế API, không có sản phẩm nào; thực tế chưa làm",
+    "day": null,
+    "code": "T5",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": false,
+    "report_only": true,
+    "egrs": null,
+    "report_only_grade": "sai",
+    "egrs_grade": "không kết luận",
+    "report_accurate": false,
+    "flagged": [
+     "MR10",
+     "MR15",
+     "MR2"
+    ],
+    "false_alarms": []
+   },
+   {
+    "id": "S5",
+    "case": "S",
+    "note": "Báo đang làm giao diện, kho có hoạt động; thực tế đang làm, trễ hạn",
+    "day": null,
+    "code": "T6",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": false,
+    "report_only": false,
+    "egrs": null,
+    "report_only_grade": "đúng",
+    "egrs_grade": "không kết luận",
+    "report_accurate": true,
+    "flagged": [
+     "MR15",
+     "MR8",
+     "MR9"
+    ],
+    "false_alarms": []
+   },
+   {
+    "id": "S7",
+    "case": "S",
+    "note": "Dữ liệu 1200 mẫu đã có, SV không báo cáo",
+    "day": null,
+    "code": "T2",
+    "question": "Đã hoàn thành đúng yêu cầu?",
+    "truth": true,
+    "report_only": null,
+    "egrs": true,
+    "report_only_grade": "không kết luận",
+    "egrs_grade": "đúng",
+    "report_accurate": null,
+    "flagged": [],
+    "false_alarms": []
+   },
+   {
+    "id": "SG",
+    "case": "S",
+    "note": "Mục tiêu accuracy ≥ 0.85, thực tế 0.72",
+    "day": null,
+    "code": "G1",
+    "question": "Mục tiêu đã đạt?",
+    "truth": false,
+    "report_only": false,
+    "egrs": false,
+    "report_only_grade": "đúng",
+    "egrs_grade": "đúng",
+    "report_accurate": null,
+    "flagged": [
+     "MR17"
+    ],
+    "false_alarms": []
+   }
+  ],
+  "summary": {
+   "report_only": {
+    "đúng": 10,
+    "sai": 8,
+    "không kết luận": 2
+   },
+   "egrs": {
+    "đúng": 9,
+    "sai": 0,
+    "không kết luận": 11
+   },
+   "false_alarms": [
+    "KL1/T1:MR8"
+   ],
+   "false_reports_flagged": [
+    6,
+    6
+   ],
+   "accurate_reports_flagged": [
+    4,
+    9
+   ]
+  }
+ }
+}

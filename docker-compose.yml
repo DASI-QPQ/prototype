@@ -1,0 +1,41 @@
+# Nguyên mẫu ĐACN (NV5). Cổng và volume tách khỏi egrs-platform nên hai bộ chạy song song được.
+name: egrs-nv5
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: egrs
+      POSTGRES_PASSWORD: egrs
+      POSTGRES_DB: egrs
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U egrs -d egrs"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://egrs:egrs@db:5432/egrs
+      # không bắt buộc: dữ liệu mẫu đọc bản ghi; có khóa thì nội dung mới nhập vào được gửi tới DeepSeek
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      LLM_MAX_CALLS: ${LLM_MAX_CALLS:-0}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8001:8000"
+
+  frontend:
+    build: ./frontend
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "8081:80"
+
+volumes:
+  pgdata:
